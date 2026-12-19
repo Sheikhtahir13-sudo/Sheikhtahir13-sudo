@@ -54,8 +54,6 @@
 
 ✅ OOP
 
-✅ Git & GitHub
-
 🔄 NumPy
 
 🔄 Pandas
