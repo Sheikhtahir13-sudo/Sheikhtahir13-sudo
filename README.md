@@ -54,15 +54,15 @@
 
 ✅ OOP
 
-🔄 NumPy
+✅ NumPy
 
-🔄 Pandas
+✅ Pandas
 
 🔄 SQL
 
-⬜ Matplotlib
+🔄 Matplotlib
 
-⬜ Scikit-Learn
+🔄 Scikit-Learn
 
 ⬜ Machine Learning
 
